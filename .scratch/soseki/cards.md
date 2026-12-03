@@ -20,6 +20,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 14 | 2 | L69–132 · da carta de Ano-Novo de Meitei à reação do professor | 54 pares |
 | 15 | 2 | L133–155 · da doença de Mikeko à leitura de O gigante Gravidade | 90 pares |
 | 16 | 2 | L156–169 · da chegada de Kangetsu ao fim do relato de Meitei sobre o pinheiro | 94 pares |
-| 17 | 2 | Retomar em L170, 「なるほど伺って見ると不思議な事で, no relato de Kangetsu | Próximo |
+| 17 | 2 | L170–190 · do relato de Kangetsu na ponte Azuma ao começo da réplica do professor | 56 pares |
+| 18 | 2 | Retomar em L191, 「いや日は違うようだ, quando o professor conta o próprio caso | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
