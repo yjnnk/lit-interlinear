@@ -27,6 +27,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 21 | 3 | L228–230 · da conversa de Meitei com a mulher do professor ao início do ensaio de Kangetsu | 78 pares |
 | 22 | 3 | L231–237 · do ensaio de Kangetsu ao relato de Meitei sobre o caso de Tōfū em Takanawa | 84 pares |
 | 23 | 3 | L238–241 · da chegada da senhora Kaneda à revelação de como ela se informava sobre Kangetsu | 89 pares |
-| 24 | 3 | Retomar em L242, com Meitei ainda assistindo à discussão | Próximo |
+| 24 | 3 | L242–245 · das perguntas sobre Kangetsu à revelação de Meitei sobre o suposto barão | 119 pares |
+| 25 | 3 | Retomar em L246, quando o gato pensa em visitar a casa dos Kaneda | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
