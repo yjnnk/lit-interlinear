@@ -18,6 +18,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 12 | 2 | L61–64 · da visita a Mikeko até Kuro desaparecer pela cerca | 110 pares |
 | 13 | 2 | L65–68 · da chegada de Ochi Tōfū à chegada da carta de Meitei | 92 pares |
 | 14 | 2 | L69–132 · da carta de Ano-Novo de Meitei à reação do professor | 54 pares |
-| 15 | 2 | Retomar em L133, それから四五日は別段の事もなく, quando o gato volta a procurar Mikeko | Próximo |
+| 15 | 2 | L133–155 · da doença de Mikeko à leitura de O gigante Gravidade | 90 pares |
+| 16 | 2 | Retomar em L156, depois dos elogios de Meitei à tradução do professor | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
