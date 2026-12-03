@@ -1,6 +1,16 @@
 import { bookFourEntries, bookThreeEntries, bookTwoEntries, opening, openingEntries, readingDictionaryForms, readingPassages, translations, wordGlosses } from './glosses.js';
 
 const app = document.querySelector('#app');
+const themePicker = document.querySelector('#theme');
+themePicker.value = document.documentElement.dataset.theme ?? 'dark';
+themePicker.addEventListener('change', () => {
+  document.documentElement.dataset.theme = themePicker.value;
+  try {
+    localStorage.setItem('reader-theme', themePicker.value);
+  } catch {
+    // The selected theme remains usable when browser storage is unavailable.
+  }
+});
 const labels = ['I', 'II', 'III', 'IV'];
 const authors = [{ name: 'Virgílio', works: [{ title: 'Geórgicas', id: 'georgicas' }] }];
 const dictionary = 'https://logeion.uchicago.edu/';
@@ -125,6 +135,19 @@ async function render() {
     <p class="note muted">Lemas e análise do <a href="https://github.com/CIRCSE/LASLA">LASLA via LiLa</a>. Verbetes de <a href="https://doi.org/10.5281/zenodo.13989172">Fonseca, Cardoso e Velez, edição digital de Lucas Consolin Dezotti</a>. Formas latinas de <a href="https://github.com/PerseusDL/lexica">Lewis &amp; Short, edição digital do Perseus</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Dados de LiLa adaptados sob <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
     <dialog aria-labelledby="dialog-title"><form method="dialog"><button class="control">Fechar</button></form><h2 id="dialog-title">Vocabulário</h2><div id="mobile-entry"></div></dialog>`;
   const dialog = app.querySelector('dialog');
+  let pointerStartedOutside = false;
+  const outsideDialog = event => {
+    const bounds = dialog.getBoundingClientRect();
+    return event.clientX < bounds.left || event.clientX > bounds.right
+      || event.clientY < bounds.top || event.clientY > bounds.bottom;
+  };
+  dialog.addEventListener('pointerdown', event => {
+    pointerStartedOutside = outsideDialog(event);
+  });
+  dialog.addEventListener('click', event => {
+    if (pointerStartedOutside && outsideDialog(event)) dialog.close();
+    pointerStartedOutside = false;
+  });
   const verses = app.querySelector('.verses');
   const mobile = matchMedia('(max-width: 760px)');
   let selected;
