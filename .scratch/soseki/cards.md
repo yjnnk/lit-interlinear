@@ -30,6 +30,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 24 | 3 | L242–245 · das perguntas sobre Kangetsu à revelação de Meitei sobre o suposto barão | 119 pares |
 | 25 | 3 | L246–249 · da decisão de investigar os Kaneda à campainha do outro lado do corredor | 87 pares |
 | 26 | 3 | L250–252 · da conversa de Tomiko ao telefone à volta do gato para casa | 54 pares · capítulo completo |
-| 27 | 4 | Retomar em L255, 例によって金田邸へ忍び込む, quando o gato volta à casa dos Kaneda | Próximo |
+| 27 | 4 | L255–259 · da volta à casa dos Kaneda às reflexões do gato sobre o perigo | 46 pares |
+| 28 | 4 | Retomar em L260 | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
