@@ -24,6 +24,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 18 | 2 | L191–201 · do caso do professor aos comentários do gato sobre os três homens | 100 pares |
 | 19 | 2 | L202–221 · da volta à casa de Mikeko à última frase do capítulo | 54 pares · capítulo completo |
 | 20 | 3 | L223–227 · do balanço do gato sobre a fama à visita de Meitei | 88 pares |
-| 21 | 3 | Retomar em L228, depois que a mulher do professor interrompe a costura e entra na sala | Próximo |
+| 21 | 3 | L228–230 · da conversa de Meitei com a mulher do professor ao início do ensaio de Kangetsu | 78 pares |
+| 22 | 3 | Retomar em L231, quando Kangetsu começa a exposição | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
