@@ -14,6 +14,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 08 | 2 | L39–44 · de 吾輩は新年来多少有名になった até a chegada de Kangetsu | 57 pares |
 | 09 | 2 | L45–53 · da conversa com Kangetsu até 利かないものは利かないのだ | 105 pares |
 | 10 | 2 | L55–57 · de 無暗にタカジヤスターゼを攻撃する até o gato querer provar a sopa | 39 pares |
-| 11 | 2 | Retomar em L58, 吾輩は猫ではあるが大抵のものは食う | Próximo |
+| 11 | 2 | L58–60 · de 吾輩は猫ではあるが大抵のものは食う até Osan arrancar o mochi | 106 pares |
+| 12 | 2 | Retomar em L61, こんな失敗をした時には, quando o gato vai visitar a gata Mike | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
