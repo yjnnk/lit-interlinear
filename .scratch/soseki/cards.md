@@ -33,6 +33,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 27 | 4 | L255–259 · da volta à casa dos Kaneda às reflexões do gato sobre o perigo | 46 pares |
 | 28 | 4 | L260–279 · do visitante dos Kaneda à queixa de Hanako sobre a cerveja recusada | 49 pares |
 | 29 | 4 | L280–303 · do pedido de Kaneda a Suzuki às indicações para encontrar a casa de Kushami | 53 pares |
-| 30 | 4 | Retomar em L304, após Suzuki receber as indicações | Próximo |
+| 30 | 4 | L304–313 · da volta do gato à descoberta de Kushami na varanda | 52 pares |
+| 31 | 4 | Retomar em L314, na conversa de Kushami com a mulher | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
