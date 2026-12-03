@@ -42,6 +42,12 @@ h2 { font-size: 1rem; margin: 0 0 .75rem; }
 h3, h4 { font-size: .875rem; }
 .catalog { max-width: 68ch; }
 .catalog summary { cursor: pointer; font-weight: 700; }
+.catalog details + details { margin-top: 1rem; }
+.interlinear { max-width: 68ch; }
+.interlinear-pair { padding-block: .75rem; border-bottom: 1px solid var(--rule); }
+.interlinear-pair p { margin: 0; }
+.interlinear-pair p[lang="ja"] { font-size: 1.1rem; line-height: 1.8; margin-bottom: .35rem; }
+.interlinear-pair .muted { font-size: .95rem; }
 .catalog article { margin-top: 1rem; padding-block: 1rem; border-top: 1px solid var(--rule); }
 .books, .controls { display: flex; flex-wrap: wrap; gap: .65rem 1.2rem; align-items: center; }
 .books [aria-current] { color: var(--text); font-weight: 700; text-decoration-thickness: 2px; }
