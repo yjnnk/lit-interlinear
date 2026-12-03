@@ -35,6 +35,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 29 | 4 | L280–303 · do pedido de Kaneda a Suzuki às indicações para encontrar a casa de Kushami | 53 pares |
 | 30 | 4 | L304–313 · da volta do gato à descoberta de Kushami na varanda | 52 pares |
 | 31 | 4 | L314–335 · da conversa na varanda à chegada de Suzuki e à disputa pela almofada | 69 pares |
-| 32 | 4 | Retomar em L336, na conversa entre Kushami e Suzuki | Próximo |
+| 32 | 4 | L336–381 · da conversa entre velhos amigos ao pedido de Suzuki sobre Kangetsu | 73 pares |
+| 33 | 4 | Retomar em L382, após Suzuki se oferecer como intermediário | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
