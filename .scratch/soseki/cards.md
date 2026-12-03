@@ -15,6 +15,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 09 | 2 | L45–53 · da conversa com Kangetsu até 利かないものは利かないのだ | 105 pares |
 | 10 | 2 | L55–57 · de 無暗にタカジヤスターゼを攻撃する até o gato querer provar a sopa | 39 pares |
 | 11 | 2 | L58–60 · de 吾輩は猫ではあるが大抵のものは食う até Osan arrancar o mochi | 106 pares |
-| 12 | 2 | Retomar em L61, こんな失敗をした時には, quando o gato vai visitar a gata Mike | Próximo |
+| 12 | 2 | L61–64 · da visita a Mikeko até Kuro desaparecer pela cerca | 110 pares |
+| 13 | 2 | Retomar em L65, 家へ帰ると座敷の中が, na chegada de Ochi Tōfū | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
