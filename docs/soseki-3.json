@@ -1830,5 +1830,353 @@
   [
     "妻君は笑いながら「同じ事ですわ」と云う。",
     "A mulher riu. «Dá no mesmo.»"
+  ],
+  [
+    "吾輩は今まで向う横丁へ足を踏み込んだ事はない。",
+    "Até então eu nunca pusera as patas na travessa do outro lado."
+  ],
+  [
+    "角屋敷の金田とは、どんな構えか見た事は無論ない。",
+    "Claro que nunca tinha visto a casa dos Kaneda, na esquina, nem sabia que aspecto tinha."
+  ],
+  [
+    "聞いた事さえ今が始めてである。",
+    "Era a primeira vez que sequer ouvia falar dela."
+  ],
+  [
+    "主人の家で実業家が話頭に上った事は一返もないので、主人の飯を食う吾輩までがこの方面には単に無関係なるのみならず、はなはだ冷淡であった。",
+    "Na casa do meu dono, nunca se falava de homens de negócios. Até eu, que como do que ele me dá, além de não ter ligação com esse mundo, era dos mais indiferentes a ele."
+  ],
+  [
+    "しかるに先刻図らずも鼻子の訪問を受けて、余所ながらその談話を拝聴し、その令嬢の艶美を想像し、またその富貴、権勢を思い浮べて見ると、猫ながら安閑として椽側に寝転んでいられなくなった。",
+    "Mas, depois da visita inesperada de Hanako, ouvi de longe o que ela dizia. Imaginei a beleza da filha e pensei na riqueza e no poder da família. Mesmo sendo gato, já não conseguia ficar refestelado na varanda como se nada houvesse."
+  ],
+  [
+    "しかのみならず吾輩は寒月君に対してはなはだ同情の至りに堪えん。",
+    "Além disso, sinto por Kangetsu uma compaixão que mal consigo conter."
+  ],
+  [
+    "先方では博士の奥さんやら、車屋の神さんやら、二絃琴の天璋院まで買収して知らぬ間に、前歯の欠けたのさえ探偵しているのに、寒月君の方ではただニヤニヤして羽織の紐ばかり気にしているのは、いかに卒業したての理学士にせよ、あまり能がなさ過ぎる。",
+    "Do outro lado, compraram a mulher do doutor, a mulher do puxador de riquixá e até a tal senhora Tenshōin da cítara de duas cordas. Sem que Kangetsu desconfiasse, investigaram até seu dente quebrado. E ele só dá risadinhas e mexe no cordão do haori. Mesmo para um bacharel em ciências recém-formado, é falta de iniciativa demais."
+  ],
+  [
+    "と言って、ああ云う偉大な鼻を顔の中に安置している女の事だから、滅多な者では寄り付ける訳の者ではない。",
+    "Por outro lado, uma mulher que instalou tão grande nariz no rosto não é pessoa de quem qualquer um consiga se aproximar."
+  ],
+  [
+    "こう云う事件に関しては主人はむしろ無頓着でかつあまりに銭がなさ過ぎる。",
+    "Em assuntos desse gênero, meu dono é um tanto indiferente e tem dinheiro de menos."
+  ],
+  [
+    "迷亭は銭に不自由はしないが、あんな偶然童子だから、寒月に援けを与える便宜は尠かろう。",
+    "Meitei não passa aperto de dinheiro, mas é tão dado ao acaso que dificilmente poderá ajudar Kangetsu."
+  ],
+  [
+    "して見ると可哀相なのは首縊りの力学を演説する先生ばかりとなる。",
+    "Assim, o único digno de pena é o professor que dá conferências sobre a mecânica do enforcamento."
+  ],
+  [
+    "吾輩でも奮発して、敵城へ乗り込んでその動静を偵察してやらなくては、あまり不公平である。",
+    "Se nem eu tomar coragem para entrar na fortaleza inimiga e averiguar o que se passa por lá, a situação será injusta demais."
+  ],
+  [
+    "吾輩は猫だけれど、エピクテタスを読んで机の上へ叩きつけるくらいな学者の家に寄寓する猫で、世間一般の痴猫、愚猫とは少しく撰を殊にしている。",
+    "Sou gato, sim, mas moro na casa de um erudito que chega a ler Epicteto e depois atirá-lo contra a escrivaninha. Tenho algo que me distingue dos gatos tolos e estúpidos em geral."
+  ],
+  [
+    "この冒険をあえてするくらいの義侠心は固より尻尾の先に畳み込んである。",
+    "O espírito de cavalaria necessário para me atrever a tal aventura sempre esteve guardado na ponta do meu rabo."
+  ],
+  [
+    "何も寒月君に恩になったと云う訳もないが、これはただに個人のためにする血気躁狂の沙汰ではない。",
+    "Não é que eu deva um favor a Kangetsu. Tampouco é um arroubo imprudente em benefício de uma só pessoa."
+  ],
+  [
+    "大きく云えば公平を好み中庸を愛する天意を現実にする天晴な美挙だ。",
+    "Em termos mais elevados, é um belo feito que realiza a vontade do céu, amiga da justiça e da moderação."
+  ],
+  [
+    "人の許諾を経ずして吾妻橋事件などを至る処に振り廻わす以上は、人の軒下に犬を忍ばして、その報道を得々として逢う人に吹聴する以上は、車夫、馬丁、無頼漢、ごろつき書生、日雇婆、産婆、妖婆、按摩、頓馬に至るまでを使用して国家有用の材に煩を及ぼして顧みざる以上は――猫にも覚悟がある。",
+    "Se saem espalhando por toda parte o episódio da ponte Azuma sem pedir licença aos envolvidos, se põem cães de tocaia debaixo do beiral dos outros e depois se gabam diante de quem encontram do que vieram a saber, se mobilizam puxadores de riquixá, tratadores de cavalos, vadios, estudantes arruaceiros, velhas diaristas, parteiras, bruxas, massagistas e até paspalhões para importunar, sem escrúpulo, um homem útil à nação, então até um gato sabe o que tem de fazer."
+  ],
+  [
+    "幸い天気も好い、霜解は少々閉口するが道のためには一命もすてる。",
+    "Por sorte, o tempo está bom. O degelo da geada é um tanto incômodo, mas pela boa causa até a vida eu dou."
+  ],
+  [
+    "足の裏へ泥が着いて、椽側へ梅の花の印を押すくらいな事は、ただ御三の迷惑にはなるか知れんが、吾輩の苦痛とは申されない。",
+    "Sujar de lama a sola das patas e carimbar flores de ameixeira na varanda talvez incomode Osan. A mim não se pode dizer que custe nada."
+  ],
+  [
+    "翌日とも云わずこれから出掛けようと勇猛精進の大決心を起して台所まで飛んで出たが「待てよ」と考えた。",
+    "Em vez de esperar o dia seguinte, tomei a grande e intrépida resolução de partir na mesma hora. Disparei até a cozinha, mas então pensei «Espere aí»."
+  ],
+  [
+    "吾輩は猫として進化の極度に達しているのみならず、脳力の発達においてはあえて中学の三年生に劣らざるつもりであるが、悲しいかな咽喉の構造だけはどこまでも猫なので人間の言語が饒舌れない。",
+    "Como gato, cheguei ao mais alto grau da evolução e, no que toca ao desenvolvimento da inteligência, não me julgo inferior a um aluno do terceiro ano do ginásio. Infelizmente, na estrutura da garganta continuo sendo gato até o fim e não consigo falar a língua dos humanos."
+  ],
+  [
+    "よし首尾よく金田邸へ忍び込んで、充分敵の情勢を見届けたところで、肝心の寒月君に教えてやる訳に行かない。",
+    "Mesmo que me esgueire sem tropeço para dentro da casa dos Kaneda e fique a par de toda a situação do inimigo, não terei como contar justamente a Kangetsu."
+  ],
+  [
+    "主人にも迷亭先生にも話せない。",
+    "Também não poderei contar ao meu dono nem a Meitei."
+  ],
+  [
+    "話せないとすれば土中にある金剛石の日を受けて光らぬと同じ事で、せっかくの智識も無用の長物となる。",
+    "Se não posso contar, é como um diamante enterrado que não recebe a luz do sol para brilhar. Todo aquele saber, obtido com tamanho esforço, acaba inútil."
+  ],
+  [
+    "これは愚だ、やめようかしらんと上り口で佇んで見た。",
+    "«Isso é tolice. Melhor desistir?», pensei, parando junto ao degrau da entrada."
+  ],
+  [
+    "しかし一度思い立った事を中途でやめるのは、白雨が来るかと待っている時黒雲共隣国へ通り過ぎたように、何となく残り惜しい。",
+    "Contudo, deixar pela metade o que se resolveu fazer dá certa pena. É como esperar uma pancada de chuva e ver as nuvens negras passarem direto para a província vizinha."
+  ],
+  [
+    "それも非がこっちにあれば格別だが、いわゆる正義のため、人道のためなら、たとい無駄死をやるまでも進むのが、義務を知る男児の本懐であろう。",
+    "Se a culpa fosse minha, seria outra história. Mas, pela chamada justiça e pela humanidade, seguir em frente, mesmo que seja para morrer em vão, é a aspiração de um homem que conhece seu dever."
+  ],
+  [
+    "無駄骨を折り、無駄足を汚すくらいは猫として適当のところである。",
+    "Fazer um esforço em vão e sujar as patas à toa está bem ao alcance de um gato."
+  ],
+  [
+    "猫と生れた因果で寒月、迷亭、苦沙弥諸先生と三寸の舌頭に相互の思想を交換する技倆はないが、猫だけに忍びの術は諸先生より達者である。",
+    "Por ter nascido gato, não tenho o talento de trocar ideias com Kangetsu, Meitei e Kushami por meio de uns três dedos de língua. Mas, precisamente por ser gato, sei me esgueirar melhor que todos eles."
+  ],
+  [
+    "他人の出来ぬ事を成就するのはそれ自身において愉快である。",
+    "Conseguir o que os outros não conseguem já é um prazer por si só."
+  ],
+  [
+    "吾一箇でも、金田の内幕を知るのは、誰も知らぬより愉快である。",
+    "Mesmo que eu seja o único, é mais divertido conhecer os segredos dos Kaneda do que deixá-los sem que ninguém os conheça."
+  ],
+  [
+    "人に告げられんでも人に知られているなと云う自覚を彼等に与うるだけが愉快である。",
+    "Ainda que eu não possa contar a ninguém, só de fazer com que os Kaneda sintam que alguém está a par de seus segredos já terei prazer."
+  ],
+  [
+    "こんなに愉快が続々出て来ては行かずにはいられない。",
+    "Com tantos prazeres a me ocorrerem um atrás do outro, não posso deixar de ir."
+  ],
+  [
+    "やはり行く事に致そう。",
+    "Vou, afinal."
+  ],
+  [
+    "向う横町へ来て見ると、聞いた通りの西洋館が角地面を吾物顔に占領している。",
+    "Chegando à travessa do outro lado, vi o casarão ocidental de que me haviam falado, ocupando o terreno da esquina com ar de dono de tudo."
+  ],
+  [
+    "この主人もこの西洋館のごとく傲慢に構えているんだろうと、門を這入ってその建築を眺めて見たがただ人を威圧しようと、二階作りが無意味に突っ立っているほかに何等の能もない構造であった。",
+    "«O dono da casa deve ser tão arrogante quanto o próprio casarão», pensei. Entrei pelo portão e examinei a construção. Não tinha outro mérito senão o de erguer, sem propósito, dois andares para intimidar quem passasse."
+  ],
+  [
+    "迷亭のいわゆる月並とはこれであろうか。",
+    "Será a isso que Meitei chama banal?"
+  ],
+  [
+    "玄関を右に見て、植込の中を通り抜けて、勝手口へ廻る。",
+    "Deixei a entrada principal à direita, atravessei os arbustos e fui dar na entrada de serviço."
+  ],
+  [
+    "さすがに勝手は広い、苦沙弥先生の台所の十倍はたしかにある。",
+    "A cozinha, é verdade, era ampla, pelo menos dez vezes maior que a do professor Kushami."
+  ],
+  [
+    "せんだって日本新聞に詳しく書いてあった大隈伯の勝手にも劣るまいと思うくらい整然とぴかぴかしている。",
+    "Tudo estava tão em ordem e tão brilhante que não devia ficar atrás da cozinha do conde Ōkuma, descrita outro dia em minúcias no jornal Nihon."
+  ],
+  [
+    "「模範勝手だな」と這入り込む。",
+    "«Uma cozinha exemplar», pensei, entrando."
+  ],
+  [
+    "見ると漆喰で叩き上げた二坪ほどの土間に、例の車屋の神さんが立ちながら、御飯焚きと車夫を相手にしきりに何か弁じている。",
+    "Num piso de terra batida revestido de argamassa, de uns dois tsubo, estava em pé a mulher do puxador de riquixá. Falava sem parar para o cozinheiro e para o puxador empregado na casa."
+  ],
+  [
+    "こいつは剣呑だと水桶の裏へかくれる。",
+    "«Isso é perigoso», pensei, escondendo-me atrás do balde de água."
+  ],
+  [
+    "「あの教師あ、うちの旦那の名を知らないのかね」と飯焚が云う。",
+    "«Será que aquele professor não conhece o nome do nosso patrão?», disse o cozinheiro."
+  ],
+  [
+    "「知らねえ事があるもんか、この界隈で金田さんの御屋敷を知らなけりゃ眼も耳もねえ片輪だあな」これは抱え車夫の声である。",
+    "«Como não ia conhecer? Quem mora nestas bandas e não conhece a casa do senhor Kaneda deve ser cego e surdo», disse o puxador empregado na casa."
+  ],
+  [
+    "「なんとも云えないよ。",
+    "«Nunca se sabe."
+  ],
+  [
+    "あの教師と来たら、本よりほかに何にも知らない変人なんだからねえ。",
+    "Aquele professor é um esquisitão que não sabe nada além de livros."
+  ],
+  [
+    "旦那の事を少しでも知ってりゃ恐れるかも知れないが、駄目だよ、自分の小供の歳さえ知らないんだもの」と神さんが云う。",
+    "Se soubesse um pouco do patrão, talvez tivesse medo, mas não há jeito. Nem a idade dos próprios filhos ele sabe», disse a mulher."
+  ],
+  [
+    "「金田さんでも恐れねえかな、厄介な唐変木だ。",
+    "«Nem do senhor Kaneda ele tem medo? Que cabeça-dura dos infernos!"
+  ],
+  [
+    "構あ事あねえ、みんなで威嚇かしてやろうじゃねえか」「それが好いよ。",
+    "Não importa. Vamos todos dar um susto nele.» «Isso mesmo."
+  ],
+  [
+    "奥様の鼻が大き過ぎるの、顔が気に喰わないのって――そりゃあ酷い事を云うんだよ。",
+    "Diz que a patroa tem o nariz grande demais, que não gosta da cara dela. Fala umas coisas horríveis."
+  ],
+  [
+    "自分の面あ今戸焼の狸見たような癖に――あれで一人前だと思っているんだからやれ切れないじゃないか」「顔ばかりじゃない、手拭を提げて湯に行くところからして、いやに高慢ちきじゃないか。",
+    "A cara dele é que parece um tanuki de cerâmica de Imado, e ainda se acha gente de importância. É de perder a paciência, não é?» «E não é só a cara. Até quando vai ao banho, de toalha na mão, anda todo cheio de si."
+  ],
+  [
+    "自分くらいえらい者は無いつもりでいるんだよ」と苦沙弥先生は飯焚にも大に不人望である。",
+    "Acha que não há ninguém mais importante que ele.» O professor Kushami também era muito malvisto pelo cozinheiro."
+  ],
+  [
+    "「何でも大勢であいつの垣根の傍へ行って悪口をさんざんいってやるんだね」「そうしたらきっと恐れ入るよ」「しかしこっちの姿を見せちゃあ面白くねえから、声だけ聞かして、勉強の邪魔をした上に、出来るだけじらしてやれって、さっき奥様が言い付けておいでなすったぜ」「そりゃ分っているよ」と神さんは悪口の三分の一を引き受けると云う意味を示す。",
+    "«É só irmos todos para junto da cerca dele e falar mal até cansar.» «Assim ele vai ficar com medo, com certeza.» «Mas, se ele vir nossa cara, perde a graça. A patroa mandou agora há pouco deixar que ouça só as vozes, atrapalhar os estudos dele e irritá-lo o máximo possível.» «Pode deixar», disse a mulher, dando a entender que se encarregaria de um terço dos insultos."
+  ],
+  [
+    "なるほどこの手合が苦沙弥先生を冷やかしに来るなと三人の横を、そっと通り抜けて奥へ這入る。",
+    "«É esse o pessoal que vem importunar o professor Kushami», pensei, passando de mansinho pelos três para seguir para dentro."
+  ],
+  [
+    "猫の足はあれども無きがごとし、どこを歩いても不器用な音のした試しがない。",
+    "Patas de gato são como se não existissem. Seja onde for que eu ande, nunca fizeram um ruído desastrado."
+  ],
+  [
+    "空を踏むがごとく、雲を行くがごとく、水中に磬を打つがごとく、洞裏に瑟を鼓するがごとく、醍醐の妙味を甞めて言詮のほかに冷暖を自知するがごとし。",
+    "É como pisar no ar, caminhar pelas nuvens, percutir um sino de pedra sob a água, tocar uma cítara numa caverna, provar a suprema delícia do leite refinado e saber por si mesmo, sem palavras, se é quente ou frio."
+  ],
+  [
+    "月並な西洋館もなく、模範勝手もなく、車屋の神さんも、権助も、飯焚も、御嬢さまも、仲働きも、鼻子夫人も、夫人の旦那様もない。",
+    "Não há casarão ocidental banal, nem cozinha exemplar, nem mulher de puxador de riquixá, nem criado, nem cozinheiro, nem moça da casa, nem criada de dentro, nem senhora Hanako, nem marido da senhora."
+  ],
+  [
+    "行きたいところへ行って聞きたい話を聞いて、舌を出し尻尾を掉って、髭をぴんと立てて悠々と帰るのみである。",
+    "Vou aonde quero, ouço o que quero e volto sem pressa, mostrando a língua, sacudindo o rabo e com os bigodes bem espetados."
+  ],
+  [
+    "ことに吾輩はこの道に掛けては日本一の堪能である。",
+    "Nesse ofício, em especial, sou o mais hábil de todo o Japão."
+  ],
+  [
+    "草双紙にある猫又の血脈を受けておりはせぬかと自ら疑うくらいである。",
+    "Chego a suspeitar que corre em minhas veias o sangue dos nekomata dos livros ilustrados."
+  ],
+  [
+    "蟇の額には夜光の明珠があると云うが、吾輩の尻尾には神祇釈教恋無常は無論の事、満天下の人間を馬鹿にする一家相伝の妙薬が詰め込んである。",
+    "Dizem que na testa do sapo há uma joia que brilha de noite. No meu rabo, além de deuses, budas, amores e da certeza de que tudo passa, está guardada uma poção que só minha linhagem conhece, capaz de fazer de todos os humanos sob o céu uns tolos."
+  ],
+  [
+    "金田家の廊下を人の知らぬ間に横行するくらいは、仁王様が心太を踏み潰すよりも容易である。",
+    "Percorrer os corredores dos Kaneda sem que ninguém perceba é mais fácil que um guardião Niō esmagar gelatina de algas com o pé."
+  ],
+  [
+    "この時吾輩は我ながら、わが力量に感服して、これも普段大事にする尻尾の御蔭だなと気が付いて見るとただ置かれない。",
+    "Nessa hora, fiquei tão admirado com a própria habilidade que não pude ficar quieto quando me dei conta de que tudo se devia ao rabo, de que sempre cuido tão bem."
+  ],
+  [
+    "吾輩の尊敬する尻尾大明神を礼拝してニャン運長久を祈らばやと、ちょっと低頭して見たが、どうも少し見当が違うようである。",
+    "Quis prestar culto ao Grande Deus Rabo, a quem venero, e rogar por uma longa fortuna felina. Inclinei um pouco a cabeça, mas a direção não parecia certa."
+  ],
+  [
+    "なるべく尻尾の方を見て三拝しなければならん。",
+    "Eu precisava, tanto quanto possível, ficar de frente para o rabo e fazer três reverências."
+  ],
+  [
+    "尻尾の方を見ようと身体を廻すと尻尾も自然と廻る。",
+    "Quando girei o corpo para olhar para o rabo, naturalmente o rabo girou junto."
+  ],
+  [
+    "追付こうと思って首をねじると、尻尾も同じ間隔をとって、先へ馳け出す。",
+    "Torci o pescoço para alcançá-lo, mas ele disparou adiante, conservando a mesma distância."
+  ],
+  [
+    "なるほど天地玄黄を三寸裏に収めるほどの霊物だけあって、到底吾輩の手に合わない、尻尾を環る事七度び半にして草臥れたからやめにした。",
+    "Era mesmo um objeto sagrado, capaz de conter em três polegadas toda a vastidão do céu e da terra. Eu não podia competir com ele. Depois de dar sete voltas e meia atrás do rabo, cansei e parei."
+  ],
+  [
+    "少々眼がくらむ。",
+    "Fiquei um pouco tonto."
+  ],
+  [
+    "どこにいるのだかちょっと方角が分らなくなる。",
+    "Por um momento, não soube em que direção estava."
+  ],
+  [
+    "構うものかと滅茶苦茶にあるき廻る。",
+    "«Que importa?», pensei, andando a esmo."
+  ],
+  [
+    "障子の裏で鼻子の声がする。",
+    "Ouvi a voz de Hanako atrás de uma porta de papel."
+  ],
+  [
+    "ここだと立ち留まって、左右の耳をはすに切って、息を凝らす。",
+    "«É aqui.» Parei, inclinei as orelhas de lado e prendi a respiração."
+  ],
+  [
+    "「貧乏教師の癖に生意気じゃありませんか」と例の金切り声を振り立てる。",
+    "«Um professor sem um tostão, e se acha tão importante!», disse ela, levantando a voz estridente de sempre."
+  ],
+  [
+    "「うん、生意気な奴だ、ちと懲らしめのためにいじめてやろう。",
+    "«É um atrevido, sim. Vamos azucriná-lo um pouco para que aprenda."
+  ],
+  [
+    "あの学校にゃ国のものもいるからな」「誰がいるの？」「津木ピン助や福地キシャゴがいるから、頼んでからかわしてやろう」吾輩は金田君の生国は分らんが、妙な名前の人間ばかり揃った所だと少々驚いた。",
+    "Naquela escola há gente da minha terra.» «Quem?» «Pinsuke Tsuki e Kishago Fukuchi. Vou pedir que zombem dele.» Não sei de onde é o senhor Kaneda, mas me espantou um pouco que fosse um lugar tão cheio de gente com nomes esquisitos."
+  ],
+  [
+    "金田君はなお語をついで、「あいつは英語の教師かい」と聞く。",
+    "Kaneda ainda perguntou «Ele é professor de inglês?»"
+  ],
+  [
+    "「はあ、車屋の神さんの話では英語のリードルか何か専門に教えるんだって云います」「どうせ碌な教師じゃあるめえ」あるめえにも尠なからず感心した。",
+    "«Sim. Pela mulher do puxador de riquixá, sei que ensina principalmente inglês, um tal de reader, ou coisa assim.» «Num deve ser professor que preste.» Até esse «num deve» me impressionou bastante."
+  ],
+  [
+    "「この間ピン助に遇ったら、私の学校にゃ妙な奴がおります。",
+    "«Outro dia encontrei Pinsuke, e ele disse “Na minha escola há um sujeito esquisito."
+  ],
+  [
+    "生徒から先生番茶は英語で何と云いますと聞かれて、番茶は Savage tea であると真面目に答えたんで、教員間の物笑いとなっています、どうもあんな教員があるから、ほかのものの、迷惑になって困りますと云ったが、大方あいつの事だぜ」「あいつに極っていまさあ、そんな事を云いそうな面構えですよ、いやに髭なんか生やして」「怪しからん奴だ」髭を生やして怪しからなければ猫などは一疋だって怪しかりようがない。",
+    "Um aluno perguntou como se dizia bancha em inglês, e ele respondeu, muito sério, savage tea, chá selvagem. Virou motivo de riso entre os professores. É um transtorno ter um professor desses dando trabalho aos outros”. Deve ser ele.» «É ele, sim. Tem mesmo cara de quem diria isso, com aquele bigode tão presunçoso.» «Que sujeito indigno!» Se cultivar bigode fosse indigno, não haveria gato digno no mundo inteiro."
+  ],
+  [
+    "「それにあの迷亭とか、へべれけとか云う奴は、まあ何てえ、頓狂な跳返りなんでしょう、伯父の牧山男爵だなんて、あんな顔に男爵の伯父なんざ、有るはずがないと思ったんですもの」「御前がどこの馬の骨だか分らんものの言う事を真に受けるのも悪い」「悪いって、あんまり人を馬鹿にし過ぎるじゃありませんか」と大変残念そうである。",
+    "«E aquele tal Meitei, ou Bebedeira, ou sei lá o quê, que moleque mais espalhafatoso! Tio barão Makiyama, imagine. Eu bem achei que uma cara daquelas não podia ter um tio barão.» «A culpa também é sua, de acreditar no que diz um sujeito que não sabe nem de onde veio.» «Minha culpa? Não acha que foi longe demais fazendo pouco de mim?», disse ela, ainda muito ressentida."
+  ],
+  [
+    "不思議な事には寒月君の事は一言半句も出ない。",
+    "O estranho era não dizerem uma palavra sequer sobre Kangetsu."
+  ],
+  [
+    "吾輩の忍んで来る前に評判記はすんだものか、またはすでに落第と事が極って念頭にないものか、その辺は懸念もあるが仕方がない。",
+    "Será que já tinham terminado de comentá-lo antes de eu entrar às escondidas? Ou já o tinham reprovado e por isso nem pensavam nele? Fiquei na dúvida, mas não havia o que fazer."
+  ],
+  [
+    "しばらく佇んでいると廊下を隔てて向うの座敷でベルの音がする。",
+    "Parei ali por um momento. Do outro lado do corredor, soou uma campainha numa sala."
+  ],
+  [
+    "そらあすこにも何か事がある。",
+    "«Ora, deve estar acontecendo alguma coisa ali também."
+  ],
+  [
+    "後れぬ先に、とその方角へ歩を向ける。",
+    "É melhor não chegar tarde», pensei, seguindo naquela direção."
   ]
 ]
