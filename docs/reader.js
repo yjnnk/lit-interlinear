@@ -12,7 +12,11 @@ themePicker.addEventListener('change', () => {
   }
 });
 const labels = ['I', 'II', 'III', 'IV'];
-const authors = [{ name: 'Virgílio', works: [{ title: 'Geórgicas', id: 'georgicas' }] }];
+const authors = [
+  { name: 'Virgílio', works: [{ title: 'Geórgicas', id: 'georgicas' }] },
+  { name: 'Natsume Sōseki', works: [{ title: '吾輩は猫である', id: 'soseki', lang: 'ja' }] },
+];
+const sosekiSource = 'https://www.aozora.gr.jp/cards/000148/files/789_14547.html';
 const dictionary = 'https://logeion.uchicago.edu/';
 let books;
 let dictionaryForms = {};
@@ -47,9 +51,15 @@ function bookLinks(work, current) {
 function catalog() {
   return `<h1>Catálogo</h1><div class="catalog">${authors.map(author =>
     `<details open><summary>${author.name}</summary>${author.works.map(work =>
-      `<article><h2>${work.title}</h2><nav class="books" aria-label="Livros">${bookLinks(work)}</nav></article>`
+      `<article><h2${work.lang ? ` lang="${work.lang}"` : ''}>${work.title}</h2>
+        ${work.id === 'soseki' ? sosekiChapters(work)
+          : `<nav class="books" aria-label="Livros">${bookLinks(work)}</nav>`}</article>`
     ).join('')}</details>`
   ).join('')}</div>`;
+}
+
+function sosekiChapters(work, current = false) {
+  return `<nav class="books" aria-label="Capítulos"><a href="${link(work.id, 1)}"${current ? ' aria-current="page"' : ''}>Capítulo I</a></nav>`;
 }
 
 function element(tag, text, className) {
@@ -107,14 +117,43 @@ function dictionaryEntry(target, form, gloss, book, verse, parts, entries, conte
   }
 }
 
+async function renderSoseki(work, revision) {
+  document.title = `${work.title} · Natsume Sōseki`;
+  app.innerHTML = `
+    <a href="#">Catálogo</a>
+    <h1 lang="ja">${work.title}</h1>
+    <h2>Natsume Sōseki</h2>
+    ${sosekiChapters(work, true)}
+    <div class="interlinear" aria-label="Leitura interlinear"><p>Carregando o texto…</p></div>
+    <p class="note"><a href="${sosekiSource}">Texto japonês · Aozora Bunko</a></p>`;
+  const passage = app.querySelector('.interlinear');
+  try {
+    const response = await fetch(new URL('./soseki.json', import.meta.url));
+    if (!response.ok) throw new Error(response.status);
+    const pairs = await response.json();
+    if (revision !== renderId) return;
+    passage.replaceChildren(...pairs.map(([original, translation]) => {
+      const block = element('div', '', 'interlinear-pair');
+      const japanese = element('p', original);
+      japanese.lang = 'ja';
+      block.append(japanese, element('p', translation, 'muted'));
+      return block;
+    }));
+  } catch {
+    if (revision === renderId) passage.textContent = 'O texto não pôde ser carregado. Recarregue a página para tentar novamente.';
+  }
+}
+
 async function render() {
   const revision = ++renderId;
   const [id, rawBook] = location.hash.slice(1).split('/');
   const work = authors.flatMap(author => author.works).find(item => item.id === id);
   const book = Number(rawBook);
+  document.querySelector('footer').hidden = id === 'soseki' && book === 1;
+  if (work?.id === 'soseki' && book === 1) return renderSoseki(work, revision);
   if (!work || !Number.isInteger(book) || !books[book - 1]) {
     app.innerHTML = catalog();
-    document.title = 'Catálogo · Leitor latino';
+    document.title = 'Catálogo · Leitor interlinear';
     return;
   }
   const lines = books[book - 1];
