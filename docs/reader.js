@@ -17,6 +17,7 @@ const authors = [
   { name: 'Natsume Sōseki', works: [{ title: '吾輩は猫である', id: 'soseki', lang: 'ja' }] },
 ];
 const sosekiSource = 'https://www.aozora.gr.jp/cards/000148/files/789_14547.html';
+const sosekiChapters = { 1: 'soseki.json' };
 const dictionary = 'https://logeion.uchicago.edu/';
 let books;
 let dictionaryForms = {};
@@ -51,15 +52,17 @@ function bookLinks(work, current) {
 function catalog() {
   return `<h1>Catálogo</h1><div class="catalog">${authors.map(author =>
     `<details open><summary>${author.name}</summary>${author.works.map(work =>
-      `<article><h2${work.lang ? ` lang="${work.lang}"` : ''}>${work.title}</h2>
-        ${work.id === 'soseki' ? sosekiChapters(work)
-          : `<nav class="books" aria-label="Livros">${bookLinks(work)}</nav>`}</article>`
+      work.id === 'soseki'
+        ? `<article><h2 lang="${work.lang}"><a href="#${work.id}">${work.title}</a></h2></article>`
+        : `<article><h2>${work.title}</h2><nav class="books" aria-label="Livros">${bookLinks(work)}</nav></article>`
     ).join('')}</details>`
   ).join('')}</div>`;
 }
 
-function sosekiChapters(work, current = false) {
-  return `<nav class="books" aria-label="Capítulos"><a href="${link(work.id, 1)}"${current ? ' aria-current="page"' : ''}>Capítulo I</a></nav>`;
+function sosekiChapterLinks(work, current) {
+  return `<nav class="books" aria-label="Capítulos">${Object.keys(sosekiChapters).map(chapter =>
+    `<a href="${link(work.id, chapter)}" aria-label="Capítulo ${chapter}"${Number(chapter) === current ? ' aria-current="page"' : ''}>${chapter}</a>`
+  ).join('')}</nav>`;
 }
 
 function element(tag, text, className) {
@@ -117,18 +120,18 @@ function dictionaryEntry(target, form, gloss, book, verse, parts, entries, conte
   }
 }
 
-async function renderSoseki(work, revision) {
+async function renderSoseki(work, chapter, revision) {
   document.title = `${work.title} · Natsume Sōseki`;
   app.innerHTML = `
     <a href="#">Catálogo</a>
     <h1 lang="ja">${work.title}</h1>
     <h2>Natsume Sōseki</h2>
-    ${sosekiChapters(work, true)}
+    ${sosekiChapterLinks(work, chapter)}
     <div class="interlinear" aria-label="Leitura interlinear"><p>Carregando o texto…</p></div>
     <p class="note"><a href="${sosekiSource}">Texto japonês · Aozora Bunko</a></p>`;
   const passage = app.querySelector('.interlinear');
   try {
-    const response = await fetch(new URL('./soseki.json', import.meta.url));
+    const response = await fetch(new URL(sosekiChapters[chapter], import.meta.url));
     if (!response.ok) throw new Error(response.status);
     const pairs = await response.json();
     if (revision !== renderId) return;
@@ -148,10 +151,12 @@ async function render() {
   const revision = ++renderId;
   const [id, rawBook] = location.hash.slice(1).split('/');
   const work = authors.flatMap(author => author.works).find(item => item.id === id);
-  const book = Number(rawBook);
-  document.querySelector('footer').hidden = id === 'soseki' && book === 1;
-  if (work?.id === 'soseki' && book === 1) return renderSoseki(work, revision);
-  if (!work || !Number.isInteger(book) || !books[book - 1]) {
+  const book = Number(rawBook ?? (id === 'soseki' ? 1 : 0));
+  const isSoseki = work?.id === 'soseki';
+  const hasSosekiChapter = isSoseki && Object.hasOwn(sosekiChapters, book);
+  document.querySelector('footer').hidden = hasSosekiChapter;
+  if (hasSosekiChapter) return renderSoseki(work, book, revision);
+  if (!work || isSoseki || !Number.isInteger(book) || !books[book - 1]) {
     app.innerHTML = catalog();
     document.title = 'Catálogo · Leitor interlinear';
     return;
