@@ -82,28 +82,8 @@ const wordClasses = {
 };
 
 function dictionaryEntry(target, form, gloss, book, verse, parts, entries, contextual, position) {
-  target.replaceChildren(element('h3', form, 'entry'), element('p', `Livro ${labels[book - 1]}, verso ${verse}`, 'muted'));
-  target.firstChild.lang = 'la';
-  if (contextual) target.append(element('p', `No verso: ${contextual}`));
-  target.append(element('h4', 'Análise morfológica no verso'));
+  target.replaceChildren();
   const analysis = morphologyOverrides[book]?.[verse]?.[position] ?? parts;
-  if (analysis?.length) {
-    for (const [lemma, pos, morphology] of analysis) {
-      target.append(element('p', [lemma, wordClasses[pos] ?? pos].join(' · ')));
-      const traits = describeMorphology(morphology);
-      if (traits.length) {
-        const list = element('dl', '');
-        for (const [label, value] of traits) {
-          list.append(element('dt', label), element('dd', value));
-        }
-        target.append(list);
-      } else {
-        target.append(element('p', 'Sem flexão registrada para este componente.', 'muted'));
-      }
-    }
-  } else {
-    target.append(element('p', 'Análise desta ocorrência ainda não disponível.', 'muted'));
-  }
   const editorialEntries = [openingEntries, bookTwoEntries, bookThreeEntries, bookFourEntries][book - 1];
   const formKey = form.toLowerCase().replace(/[^a-z]/g, '');
   const editorialEntry = grammarEntries[book]?.[verse]?.[formKey] ?? editorialEntries?.[verse]?.[formKey];
@@ -130,6 +110,17 @@ function dictionaryEntry(target, form, gloss, book, verse, parts, entries, conte
       target.append(definitions, element('p', entry[3], 'muted'));
     }
   }
+  for (const [lemma, , morphology] of analysis ?? []) {
+    const traits = describeMorphology(morphology)
+      .filter(([label, value]) => !(label === 'Grau' && value === 'positivo')
+        && !(label === 'Forma verbal' && value === 'verbo finito'))
+      .map(([, value]) => value);
+    if (traits.length) {
+      const prefix = analysis.length > 1 ? lemma + ' · ' : '';
+      target.append(element('p', prefix + traits.join(' · '), 'muted'));
+    }
+  }
+
   if (!edited && (!parts?.length || parts.some(part => !entries[part[3]]))) {
     const lookup = element('a', 'Consultar no Logeion');
     const key = form.toLowerCase().replace(/[^a-z]/g, '');
@@ -200,7 +191,7 @@ async function render() {
       <aside class="sidebar"><section class="panel"><h2>Vocabulário</h2><div id="entry" aria-live="polite">Selecione uma palavra.</div></section></aside>
     </div>
     <p class="note muted">Lemas e análise do <a href="https://github.com/CIRCSE/LASLA">LASLA via LiLa</a>. Verbetes de <a href="https://doi.org/10.5281/zenodo.13989172">Fonseca, Cardoso e Velez, edição digital de Lucas Consolin Dezotti</a>. Formas latinas de <a href="https://github.com/PerseusDL/lexica">Lewis &amp; Short, edição digital do Perseus</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Dados de LiLa adaptados sob <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</p>
-    <dialog aria-labelledby="dialog-title"><form method="dialog"><button class="control">Fechar</button></form><h2 id="dialog-title">Vocabulário</h2><div id="mobile-entry"></div></dialog>`;
+    <dialog aria-label="Consulta de vocabulário"><form method="dialog"><button class="control">Fechar</button></form><div id="mobile-entry"></div></dialog>`;
   const dialog = app.querySelector('dialog');
   let pointerStartedOutside = false;
   const outsideDialog = event => {
