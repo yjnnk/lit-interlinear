@@ -22,6 +22,7 @@ const sosekiSource = 'https://www.aozora.gr.jp/cards/000148/files/789_14547.html
 const sosekiChapters = { 1: 'soseki.json', 2: 'soseki-2.json', 3: 'soseki-3.json', 4: 'soseki-4.json' };
 const dictionary = 'https://logeion.uchicago.edu/';
 let books;
+let showReadingTranslations = false;
 let dictionaryForms = {};
 
 function dictionaryKey(lemma) {
@@ -182,7 +183,10 @@ async function render() {
   app.innerHTML = `
     <a href="#">Catálogo</a>
     <h1>${work.title}</h1>
-    <h2>Virgílio · Livro ${labels[book - 1]}</h2>
+    <div class="reading-heading">
+      <h2>Virgílio · Livro ${labels[book - 1]}</h2>
+      <label class="controls"><input id="reading-translations" type="checkbox" role="switch"${showReadingTranslations ? ' checked' : ''}> Tradução corrida</label>
+    </div>
     <nav class="books" aria-label="Livros">${bookLinks(work, book)}</nav>
     <p class="note muted">Selecione uma palavra para consultar o vocabulário.</p>
     ${translations[book] ? `<p class="note muted">Livro I · glosas palavra por palavra nos versos 1–${(wordGlosses[book]?.length ?? 0) + 6} e tradução alinhada nos versos 7–${translations[book].length + 6}.</p>` : ''}
@@ -207,6 +211,13 @@ async function render() {
     pointerStartedOutside = false;
   });
   const verses = app.querySelector('.verses');
+  const translationToggle = app.querySelector('#reading-translations');
+  translationToggle.addEventListener('change', () => {
+    showReadingTranslations = translationToggle.checked;
+    for (const paragraph of verses.querySelectorAll('.translation')) {
+      paragraph.hidden = !showReadingTranslations;
+    }
+  });
   const mobile = matchMedia('(max-width: 760px)');
   let selected;
   const passagesByEnd = new Map(Object.entries(readingPassages[book] ?? {})
@@ -243,13 +254,18 @@ async function render() {
     const content = element('div', '', 'verse-content');
     content.append(tokens);
     const translation = translations[book]?.[verse - 7];
-    if (translation) content.append(element('div', translation, 'translation'));
+    if (translation) {
+      const paragraph = element('div', translation, 'translation');
+      paragraph.hidden = !showReadingTranslations;
+      content.append(paragraph);
+    }
     row.append(content);
     verses.append(row);
     const passage = passagesByEnd.get(verse);
     if (passage) {
       const [firstVerse, prose] = passage;
       const paragraph = element('p', prose, 'translation');
+      paragraph.hidden = !showReadingTranslations;
       paragraph.prepend(element('strong', `${firstVerse}–${verse} · `));
       verses.append(paragraph);
     }

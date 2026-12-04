@@ -82,3 +82,12 @@ a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visib
   .number { min-width: 1.8rem; }
   dialog { margin: auto auto 0; width: 100%; max-width: none; }
 }
+
+.reading-heading { display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: .5rem; }
+.reading-heading h2 { margin: 0; white-space: nowrap; }
+.reading-heading .controls { flex-wrap: nowrap; white-space: nowrap; gap: .35rem; }
+.reading-heading + .books { margin-top: .75rem; }
+
+@media (max-width: 400px) {
+  .reading-heading h2, .reading-heading .controls { font-size: .875rem; }
+}
