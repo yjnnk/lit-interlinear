@@ -1,3 +1,5 @@
+import { describeMorphology } from './grammar.js';
+import { grammarForms, morphologyOverrides, grammarEntries } from './grammar-data.js';
 import { bookFourEntries, bookThreeEntries, bookTwoEntries, opening, openingEntries, readingDictionaryForms, readingPassages, translations, wordGlosses } from './glosses.js';
 
 const app = document.querySelector('#app');
@@ -79,12 +81,32 @@ const wordClasses = {
   PROPN: 'nome próprio', SCONJ: 'conjunção subordinativa', VERB: 'verbo',
 };
 
-function dictionaryEntry(target, form, gloss, book, verse, parts, entries, contextual) {
+function dictionaryEntry(target, form, gloss, book, verse, parts, entries, contextual, position) {
   target.replaceChildren(element('h3', form, 'entry'), element('p', `Livro ${labels[book - 1]}, verso ${verse}`, 'muted'));
   target.firstChild.lang = 'la';
   if (contextual) target.append(element('p', `No verso: ${contextual}`));
+  target.append(element('h4', 'Análise morfológica no verso'));
+  const analysis = morphologyOverrides[book]?.[verse]?.[position] ?? parts;
+  if (analysis?.length) {
+    for (const [lemma, pos, morphology] of analysis) {
+      target.append(element('p', [lemma, wordClasses[pos] ?? pos].join(' · ')));
+      const traits = describeMorphology(morphology);
+      if (traits.length) {
+        const list = element('dl', '');
+        for (const [label, value] of traits) {
+          list.append(element('dt', label), element('dd', value));
+        }
+        target.append(list);
+      } else {
+        target.append(element('p', 'Sem flexão registrada para este componente.', 'muted'));
+      }
+    }
+  } else {
+    target.append(element('p', 'Análise desta ocorrência ainda não disponível.', 'muted'));
+  }
   const editorialEntries = [openingEntries, bookTwoEntries, bookThreeEntries, bookFourEntries][book - 1];
-  const editorialEntry = editorialEntries?.[verse]?.[form.toLowerCase().replace(/[^a-z]/g, '')];
+  const formKey = form.toLowerCase().replace(/[^a-z]/g, '');
+  const editorialEntry = grammarEntries[book]?.[verse]?.[formKey] ?? editorialEntries?.[verse]?.[formKey];
   const edited = editorialEntry ?? gloss?.[1];
   if (edited) {
     const [heading, ...details] = edited.split(' · ');
@@ -92,12 +114,13 @@ function dictionaryEntry(target, form, gloss, book, verse, parts, entries, conte
     title.lang = 'la';
     target.append(title, element('p', details.join(' · ')));
   }
-  for (const [lemma, pos, , key] of edited ? [] : parts ?? []) {
+  const dictionaryParts = parts?.length ? parts : analysis;
+  for (const [lemma, pos, , key] of edited ? [] : dictionaryParts ?? []) {
     const entry = entries[key];
     const keyForForms = dictionaryKey(lemma);
-    const expanded = ((book === 1 && verse >= 183 && verse <= 232) || book === 3 || book === 4)
-      ? readingDictionaryForms[keyForForms]
-      : undefined;
+    const expanded = ['NOUN', 'ADJ', 'VERB', 'AUX', 'PROPN'].includes(pos)
+      ? grammarForms[keyForForms] ?? readingDictionaryForms[keyForForms]
+      : lemma;
     const title = element('h4', expanded ?? dictionaryForms[keyForForms] ?? entry?.[0] ?? lemma, 'headword');
     title.lang = 'la';
     target.append(title, element('p', [wordClasses[pos] ?? pos, entry?.[1]].filter(Boolean).join(' · '), 'muted'));
@@ -220,7 +243,7 @@ async function render() {
         word.setAttribute('aria-pressed', 'true');
         selected = word;
         for (const selector of ['#entry', '#mobile-entry']) {
-          dictionaryEntry(app.querySelector(selector), form, gloss, book, verse, parts, entries, translation);
+          dictionaryEntry(app.querySelector(selector), form, gloss, book, verse, parts, entries, translation, position);
         }
         if (mobile.matches) dialog.showModal();
       });
