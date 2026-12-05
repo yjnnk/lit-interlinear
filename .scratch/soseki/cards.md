@@ -41,6 +41,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 35 | 4 | L427–448 · da aposta de Meitei à notícia sobre a tese de Kangetsu | 64 pares |
 | 36 | 4 | L449–462 · do discurso de Meitei à despedida de Suzuki | 69 pares · capítulo completo |
 | 37 | 5 | L464–470 · da reflexão sobre narrar um dia inteiro aos ruídos da casa adormecida | 56 pares |
-| 38 | 5 | Retomar em L471, com a noite já adiantada | Próximo |
+| 38 | 5 | L471–476 · das batidas na cozinha à digressão do gato sobre a onipotência | 90 pares |
+| 39 | 5 | Retomar após L476, depois de その訳はこうである | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
