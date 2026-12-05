@@ -19,7 +19,7 @@ const authors = [
   { name: 'Natsume Sōseki', works: [{ title: '吾輩は猫である', id: 'soseki', lang: 'ja' }] },
 ];
 const sosekiSource = 'https://www.aozora.gr.jp/cards/000148/files/789_14547.html';
-const sosekiChapters = { 1: 'soseki.json', 2: 'soseki-2.json', 3: 'soseki-3.json', 4: 'soseki-4.json' };
+const sosekiChapters = { 1: 'soseki.json', 2: 'soseki-2.json', 3: 'soseki-3.json', 4: 'soseki-4.json', 5: 'soseki-5.json' };
 const dictionary = 'https://logeion.uchicago.edu/';
 let books;
 let showReadingTranslations = false;
