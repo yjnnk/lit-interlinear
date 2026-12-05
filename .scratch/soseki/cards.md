@@ -38,6 +38,7 @@ Os números de linha abaixo se referem à [extração da edição da Aozora Bunk
 | 32 | 4 | L336–381 · da conversa entre velhos amigos ao pedido de Suzuki sobre Kangetsu | 73 pares |
 | 33 | 4 | L382–400 · da reação de Kushami ao pedido para sondar Kangetsu sobre o casamento | 56 pares |
 | 34 | 4 | L401–426 · da chegada de Meitei às lembranças dos tempos de estudante | 68 pares |
-| 35 | 4 | Retomar em L427, depois que Kushami volta a intervir na conversa | Próximo |
+| 35 | 4 | L427–448 · da aposta de Meitei à notícia sobre a tese de Kangetsu | 64 pares |
+| 36 | 4 | Retomar em L449, na conversa sobre Kangetsu e a filha de Kaneda | Próximo |
 
 Feche cada card conferindo que o original começa imediatamente após o card anterior, que toda fala ou frase tem tradução e que a ordem foi preservada. Divida trechos longos nos limites de frase ou parágrafo. Quando começar um novo capítulo, acrescente seu arquivo ao índice do leitor.
